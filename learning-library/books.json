@@ -63,7 +63,12 @@
     "url": "https://www.ituring.com.cn/book/2829",
     "source": "图灵社区",
     "full_text_downloaded": false,
-    "checked_on": "2026-12-03"
+    "checked_on": "2026-12-03",
+    "alternative_ebook": {
+      "language": "英文",
+      "url": "https://www.routledge.com/School-Family-and-Community-Partnerships-Preparing-Educators-and-Improving-Schools/Epstein/p/book/9780813350240",
+      "edition": "Student Economy Edition，基于第三版"
+    }
   },
   {
     "id": "07",
@@ -92,9 +97,9 @@
     "year": "大二",
     "title": "深度学习入门：基于Python的理论与实现",
     "author": "斋藤康毅",
-    "status": "找到出版社入口；电子版可购状态待核实",
-    "url": "https://www.ituring.com.cn/book/1921",
-    "source": "图灵社区",
+    "status": "已找到正版电子阅读入口",
+    "url": "https://www.dedao.cn/ebook/detail?id=ZykJDGjQ7AOLNa642rbP8dkEgemKDwdQDq0XoVRjpBxl95MJzqvYGynZ18MEl5Bo",
+    "source": "得到",
     "full_text_downloaded": false,
     "checked_on": "2026-12-03"
   },
@@ -147,11 +152,16 @@
     "year": "大三",
     "title": "算法（第4版）",
     "author": "Robert Sedgewick、Kevin Wayne",
-    "status": "暂按此版本匹配；已核实书目，电子版待核实",
+    "status": "暂按此版本匹配；中文版电子版待核实，英文原版可购",
     "url": "https://book.douban.com/subject/19952400/",
     "source": "豆瓣书目（不是电子版）",
     "full_text_downloaded": false,
-    "checked_on": "2026-12-03"
+    "checked_on": "2026-12-03",
+    "alternative_ebook": {
+      "language": "英文",
+      "url": "https://www.informit.com/store/algorithms-9780321573513",
+      "format": "PDF、EPUB"
+    }
   },
   {
     "id": "15",
