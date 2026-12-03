@@ -1,0 +1,178 @@
+[
+  {
+    "id": "01",
+    "year": "大一",
+    "title": "惰者集：数感与数学",
+    "author": "小平邦彦",
+    "status": "书名已确认；电子版待核实",
+    "url": "https://books.google.com/books/about/惰者集.html?id=DDQoxQEACAAJ",
+    "source": "书目记录",
+    "full_text_downloaded": false,
+    "checked_on": "2026-12-03"
+  },
+  {
+    "id": "02",
+    "year": "大一",
+    "title": "简单微积分：学校未教过的超简易入门技巧",
+    "author": "神永正博",
+    "status": "电子版入口候选，未能直接核验",
+    "url": "https://weread.qq.com/web/bookDetail/978325d0811e359e9g019e7f",
+    "source": "微信读书（待核实）",
+    "full_text_downloaded": false,
+    "checked_on": "2026-12-03"
+  },
+  {
+    "id": "03",
+    "year": "大一",
+    "title": "刻意练习：如何从新手到大师",
+    "author": "安德斯·艾利克森、罗伯特·普尔",
+    "status": "已找到正版电子阅读入口",
+    "url": "https://www.dedao.cn/ebook/detail?id=rDAOVMEb6LKoq7rM4DAYENOVl8XBgJ3QyK31v5kjeam9ZxzbQGn2PpyRdYQ2L8mX",
+    "source": "得到",
+    "full_text_downloaded": false,
+    "checked_on": "2026-12-03"
+  },
+  {
+    "id": "04",
+    "year": "大一",
+    "title": "考试脑科学：脑科学中的高效记忆法",
+    "author": "池谷裕二",
+    "status": "已找到正版电子阅读入口",
+    "url": "https://www.dedao.cn/ebook/detail?id=ZykJDGjQ7AOLNa642rbP8dkEgemKDwdGro3XoVRjpBxl95MJzqvYGynZ18MEl5Bo",
+    "source": "得到",
+    "full_text_downloaded": false,
+    "checked_on": "2026-12-03"
+  },
+  {
+    "id": "05",
+    "year": "大一",
+    "title": "程序员的数学（第2版）",
+    "author": "结城浩",
+    "status": "找到出版社入口；电子版可购状态待核实",
+    "url": "https://www.ituring.com.cn/book/2723",
+    "source": "图灵社区",
+    "full_text_downloaded": false,
+    "checked_on": "2026-12-03"
+  },
+  {
+    "id": "06",
+    "year": "大一",
+    "title": "计算机简史（第三版）",
+    "author": "马丁·坎贝尔–凯利等",
+    "status": "找到出版社入口；电子版可购状态待核实",
+    "url": "https://www.ituring.com.cn/book/2829",
+    "source": "图灵社区",
+    "full_text_downloaded": false,
+    "checked_on": "2026-12-03"
+  },
+  {
+    "id": "07",
+    "year": "大二",
+    "title": "算法图解",
+    "author": "Aditya Bhargava",
+    "status": "已找到正版电子阅读入口",
+    "url": "https://read.douban.com/ebook/52186827/",
+    "source": "豆瓣阅读",
+    "full_text_downloaded": false,
+    "checked_on": "2026-12-03"
+  },
+  {
+    "id": "08",
+    "year": "大二",
+    "title": "用Python学数学",
+    "author": "Peter Farrell",
+    "status": "已找到正版电子阅读入口；另有英文官方样章",
+    "url": "https://www.dedao.cn/ebook/detail?id=lxaVvndNG6D4kgLJ2OKxqVMmE1zXPwVxzZWAdjyQeYR75vbaBnr9ol8pZERLg1my",
+    "source": "得到",
+    "full_text_downloaded": false,
+    "checked_on": "2026-12-03"
+  },
+  {
+    "id": "09",
+    "year": "大二",
+    "title": "深度学习入门：基于Python的理论与实现",
+    "author": "斋藤康毅",
+    "status": "找到出版社入口；电子版可购状态待核实",
+    "url": "https://www.ituring.com.cn/book/1921",
+    "source": "图灵社区",
+    "full_text_downloaded": false,
+    "checked_on": "2026-12-03"
+  },
+  {
+    "id": "10",
+    "year": "大二",
+    "title": "图解HTTP",
+    "author": "上野宣",
+    "status": "已找到正版电子阅读入口",
+    "url": "https://read.douban.com/ebook/12054542/",
+    "source": "豆瓣阅读",
+    "full_text_downloaded": false,
+    "checked_on": "2026-12-03"
+  },
+  {
+    "id": "11",
+    "year": "大三",
+    "title": "SQL基础教程（第2版）",
+    "author": "MICK",
+    "status": "已找到正版电子阅读入口",
+    "url": "https://www.dedao.cn/ebook/detail?id=pqvNQ1KRJa7EmgG8MPKrzykNVbDpBWZXLywQA1xO54nlvZq296YodejLXVJE5eAd",
+    "source": "得到",
+    "full_text_downloaded": false,
+    "checked_on": "2026-12-03"
+  },
+  {
+    "id": "12",
+    "year": "大三",
+    "title": "写给大家看的设计书（第4版）",
+    "author": "Robin Williams",
+    "status": "已找到正版电子阅读入口",
+    "url": "https://www.dedao.cn/ebook/detail?id=rJRdy1qe4xAVBgZrvdGmz8ykaop6QWXnEEwEJnD7LR51qb2KY9NPMXOljVa28m5K",
+    "source": "得到",
+    "full_text_downloaded": false,
+    "checked_on": "2026-12-03"
+  },
+  {
+    "id": "13",
+    "year": "大三",
+    "title": "SQL进阶教程",
+    "author": "MICK",
+    "status": "已找到正版电子阅读入口",
+    "url": "https://www.dedao.cn/ebook/detail?id=kQX7yD4MVoN52PDAnlRdzK6qvg8XEwbdN5WZJjBb7rO4ypxGa9LeQm1kYng9YzK5",
+    "source": "得到",
+    "full_text_downloaded": false,
+    "checked_on": "2026-12-03"
+  },
+  {
+    "id": "14",
+    "year": "大三",
+    "title": "算法（第4版）",
+    "author": "Robert Sedgewick、Kevin Wayne",
+    "status": "暂按此版本匹配；已核实书目，电子版待核实",
+    "url": "https://book.douban.com/subject/19952400/",
+    "source": "豆瓣书目（不是电子版）",
+    "full_text_downloaded": false,
+    "checked_on": "2026-12-03"
+  },
+  {
+    "id": "15",
+    "year": "大四",
+    "title": "程序员修炼之道：从小工到专家",
+    "author": "Andrew Hunt、David Thomas",
+    "status": "已找到正版电子阅读入口",
+    "url": "https://www.dedao.cn/ebook/detail?id=Lk89Yv4kyM12eaG795DmKAponOvLVWvmQB0ZzdbYxN84JQR6XgEqBPljrbpzARlB",
+    "source": "得到",
+    "full_text_downloaded": false,
+    "checked_on": "2026-12-03"
+  },
+  {
+    "id": "16",
+    "year": "大四",
+    "title": "码农翻身：用故事给技术加点料",
+    "author": "刘欣",
+    "status": "已核实出版社页面；电子版待核实",
+    "url": "https://detail.youzan.com/show/goods?alias=3nqfrgkbfsqmc",
+    "source": "电子工业出版社商店",
+    "full_text_downloaded": false,
+    "checked_on": "2026-12-03"
+  }
+]
